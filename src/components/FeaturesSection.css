@@ -1,0 +1,45 @@
+.features-section { padding: 40px 0; }
+.features-title { text-align: center; font-size: 36px; font-weight: 700; color: var(--color-text-primary); margin-bottom: 50px; }
+.features-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; }
+.feature-card-title { font-size: 20px; color: var(--color-text-primary); margin-bottom: 10px; }
+.feature-card-description { font-size: 15px; color: var(--color-text-secondary); line-height: 1.6; }
+
+/* ИЗМЕНЕНИЯ ЗДЕСЬ */
+.features-title span {
+  color: var(--color-primary-red); /* Меняем на красный */
+}
+
+.feature-card {
+  flex-basis: calc(33.333% - 40px);
+  min-width: 280px;
+  background-color: var(--color-surface-2); /* Используем переменную */
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05); /* Делаем рамку почти невидимой */
+  transition: all 0.2s ease-in-out;
+    background-image: var(--pixel-pattern);
+  background-size: 2px 2px;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--color-primary-red);
+}
+
+.feature-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-primary-red); /* Меняем на красный */
+}
+
+.feature-icon svg {
+  font-size: 40px;
+  color: var(--color-primary-red); /* Меняем на красный */
+}

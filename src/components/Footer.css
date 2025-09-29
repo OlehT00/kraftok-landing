@@ -1,0 +1,59 @@
+.site-footer {
+  margin-top: auto;
+  width: 100%;
+  background-color: var(--color-background);
+  background-image: var(--pixel-pattern);
+  background-size: 2px 2px;
+  color: var(--color-text-secondary);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+}
+
+/* === ИЗМЕНЕНИЯ ЗДЕСЬ === */
+.footer-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px 24px; /* Уменьшаем вертикальный отступ */
+  display: flex;
+  justify-content: space-between; /* Расталкиваем 3 колонки по краям */
+  align-items: center; /* Выравниваем все по центру по вертикали */
+}
+
+/* Центральный блок с виджетами */
+.footer-widgets {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-widgets a {
+  display: block;
+  transition: opacity 0.2s ease;
+}
+
+.footer-widgets a:hover {
+  opacity: 0.8;
+}
+
+/* === СТАРЫЕ СТИЛИ (без изменений) === */
+
+.copyright {
+  margin: 0;
+}
+
+.footer-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-link {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--color-text-primary);
+  text-decoration: underline;
+}
