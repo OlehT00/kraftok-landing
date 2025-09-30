@@ -1,0 +1,121 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  opacity: 0;
+  animation: fadeIn 0.3s forwards;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+.modal-content {
+  width: 90%;
+  max-width: 700px;
+  padding: 40px;
+  border-radius: 12px;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  transform: scale(0.9);
+  animation: scaleIn 0.3s forwards;
+
+  /* Наша фирменная текстура */
+  background-color: var(--color-surface-1);
+  background-image: var(--pixel-pattern);
+  background-size: 2px 2px;
+}
+
+@keyframes scaleIn {
+  to { transform: scale(1); }
+}
+
+.modal-close-button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  color: var(--color-text-secondary);
+  font-size: 30px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.modal-close-button:hover {
+  color: var(--color-primary-red);
+}
+
+.modal-title {
+  text-align: center;
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 30px;
+  color: var(--color-text-primary);
+}
+
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.step-number {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid var(--color-primary-red);
+  color: var(--color-primary-red);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.step-text {
+  flex-grow: 1;
+}
+.step-text h3 { margin: 0 0 5px 0; color: var(--color-text-primary); }
+.step-text p { margin: 0; color: var(--color-text-secondary); font-size: 14px; }
+
+.step-divider {
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin: 0;
+}
+
+.step-button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.step-button.primary { background-image: var(--gradient-primary); }
+.step-button.secondary { background-image: var(--gradient-secondary); }
+.step-button:hover { transform: scale(1.05); }
+
+.step-button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

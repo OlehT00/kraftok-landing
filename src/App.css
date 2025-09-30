@@ -1,21 +1,41 @@
+/* 1. ИМПОРТИРУЕМ ШРИФТЫ С GOOGLE FONTS (САМАЯ ПЕРВАЯ СТРОКА В ФАЙЛЕ) */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Russo+One&display=swap');
+
 :root {
-  /* ... (все остальные переменные остаются) ... */
+  /* ... (все цветовые переменные остаются без изменений) ... */
   --color-primary-red: #ff3333;
+  --color-secondary-cyan: #2da9a9;
   --color-background: #121212;
   --color-surface-1: #1e1e1e;
   --color-surface-2: #2a2a2a;
   --color-text-primary: #f0f0f0;
   --color-text-secondary: #a0a0a0;
-  --gradient-primary: linear-gradient(45deg, #d32424 0%, #d33030 100%);
+  --gradient-primary: linear-gradient(45deg, #de3535 0%, #ca2121 100%);
+  --gradient-secondary: linear-gradient(45deg, #2da9a9 0%, #27cfcf 100%);
   --pixel-pattern:
     linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
 
-  /* ИЗМЕНЕНИЕ ЗДЕСЬ */
-  --gradient-secondary: linear-gradient(45deg, #2da9a9 0%, #27cfcf 100%);
+  /* 2. ДОБАВЛЯЕМ ПЕРЕМЕННЫЕ ДЛЯ ШРИФТОВ */
+  --font-headings: 'Russo One', sans-serif;
+  --font-body: 'Manrope', sans-serif;
 }
 
-/* ... (все остальные стили в App.css остаются без изменений) ... */
-body, html { margin: 0; padding: 0; height: 100%; background-color: var(--color-background); }
-body { padding-top: 70px; }
-.app-container { display: flex; flex-direction: column; min-height: calc(100vh - 70px); }
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: var(--color-background);
+}
+
+body {
+  padding-top: 70px;
+  /* 3. ПРИМЕНЯЕМ ШРИФТ ДЛЯ ВСЕГО ТЕКСТА ПО УМОЛЧАНИЮ */
+  font-family: var(--font-body);
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 70px);
+}
